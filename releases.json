@@ -1,5 +1,10 @@
 [
  {
+  "tag_name": "b237",
+  "name": "Versão 1.0.137",
+  "body": "• Quando a conexão com a Google Play falha por um instante, a tela de assinatura tenta de novo sozinha.\n• Se a Play Store do celular estiver desatualizada, a tela de assinatura avisa e leva direto para a atualização."
+ },
+ {
   "tag_name": "b236",
   "name": "Versão 1.0.136",
   "body": "O teclado ligado por cabo não desconecta mais quando o app começa a tocar música."
@@ -293,10 +298,5 @@
   "tag_name": "b160",
   "name": "Versão 1.0.60",
   "body": "Merge pull request #12 from GustavoDBP/ccr-9f9097fd-rtvrlb\n\nZera os pontos antigos e mostra o XP em volta da foto do perfil"
- },
- {
-  "tag_name": "b159",
-  "name": "Versão 1.0.59",
-  "body": "Merge pull request #11 from GustavoDBP/ccr-9f9097fd-rtvrlb\n\nRemove pontos e combo; recompensa diária em moedas"
  }
 ]
