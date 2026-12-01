@@ -1,5 +1,10 @@
 [
  {
+  "tag_name": "b238",
+  "name": "Versão 1.0.138",
+  "body": "• No começo, o app mostra como conectar o seu teclado ou piano digital, por cabo USB ou Bluetooth.\n• Com o teclado conectado, você vai direto para a primeira música."
+ },
+ {
   "tag_name": "b237",
   "name": "Versão 1.0.137",
   "body": "• Quando a conexão com a Google Play falha por um instante, a tela de assinatura tenta de novo sozinha.\n• Se a Play Store do celular estiver desatualizada, a tela de assinatura avisa e leva direto para a atualização."
@@ -293,10 +298,5 @@
   "tag_name": "b161",
   "name": "Versão 1.0.61",
   "body": "Tela da conta cabe sem rolar\n\n- Foto com o anel um pouco menor (72dp) e a conta (logo do Google ou envelope)\n  na mesma linha do e-mail, no lugar da etiqueta separada\n- Painel do nível compacto: quanto falta e \"Como ganhar XP\" na mesma linha,\n  barra e de onde veio o XP numa linha só\n- Menos espaço entre os blocos da coluna da esquerda"
- },
- {
-  "tag_name": "b160",
-  "name": "Versão 1.0.60",
-  "body": "Merge pull request #12 from GustavoDBP/ccr-9f9097fd-rtvrlb\n\nZera os pontos antigos e mostra o XP em volta da foto do perfil"
  }
 ]
