@@ -27,7 +27,7 @@
 
 <section id="pt" lang="pt-BR">
 <h1>Política de Privacidade do Pianzo</h1>
-<p class="muted">Última atualização: 16 de novembro de 2026</p>
+<p class="muted">Última atualização: 11 de dezembro de 2026</p>
 
 <p>Esta política explica quais dados o aplicativo <strong>Pianzo</strong> (Android, pacote <code>com.pianzo.app</code>)
 coleta, como usa, com quem compartilha e como você pode pedir que sejam apagados. Contato:
@@ -37,30 +37,28 @@ coleta, como usa, com quem compartilha e como você pode pedir que sejam apagado
 <ul>
   <li>O app funciona sem conta: sem entrar, seu progresso fica só no aparelho.</li>
   <li>Com uma conta, guardamos seu progresso na nuvem para você não perdê-lo e usá-lo em outros aparelhos.</li>
-  <li>Não há anúncios e não vendemos dados. Para melhorar o app, usamos o Google Analytics para Firebase (como o app
-    é usado) e o Firebase Crashlytics (relatórios de erro), sem o ID de publicidade. Você pode desligar os dois em
-    ⚙ Configurações → Privacidade.</li>
+  <li>Não há anúncios e não vendemos dados. Para melhorar o app, ele manda para o nosso servidor como é usado e os
+    erros que acontecem, sem o ID de publicidade. Você pode desligar os dois em ⚙ Configurações → Privacidade.</li>
 </ul>
 
 <h2>Dados que coletamos</h2>
 <ul>
   <li><strong>Conta</strong> (só se você criar uma): e-mail e, ao entrar com o Google, nome e foto do perfil, além de
-    um identificador da conta. Com e-mail e senha, a senha é tratada pelo Firebase Authentication e nunca fica
-    visível para nós.</li>
+    um identificador da conta. Com e-mail e senha, guardamos só uma versão embaralhada da senha (hash), que não
+    permite descobrir a senha.</li>
   <li><strong>Progresso</strong> (só com conta): histórico de prática (lições, músicas tocadas, acertos, tempos e
     estatísticas por nota), níveis, conquistas, moedas, músicas liberadas, algumas preferências do app e o modelo
     do aparelho que sincronizou por último.</li>
   <li><strong>Assinatura</strong>: a compra é feita pela Google Play. Recebemos a confirmação de que há uma
     assinatura ativa, o plano escolhido, se a renovação automática está ligada e o identificador da compra; não
     temos acesso aos seus dados de pagamento.</li>
-  <li><strong>Dados de uso</strong> (Google Analytics para Firebase, se a opção estiver ligada): o que você faz no
+  <li><strong>Dados de uso</strong> (se a opção estiver ligada): o que você faz no
     app (telas abertas; aulas, treinos e músicas começados e terminados, com acertos, tempos e níveis; ajustes;
     se toca num teclado USB, Bluetooth ou no da tela, e o nome do teclado; o uso das moedas e da tela de
     assinatura), além de informações do aparelho e do app (modelo, versão do Android, idioma, versão do app) e de
-    um identificador do app instalado (ID de instância do Firebase). O Google deduz a região aproximada (país,
-    cidade) pelo endereço IP, que não fica guardado. Não coletamos o ID de publicidade. Com uma conta, esses dados
+    um código aleatório criado na instalação do app. O país vem do chip ou do idioma do aparelho. Não coletamos o ID de publicidade. Com uma conta, esses dados
     ficam ligados ao identificador da conta. Nunca enviamos o que você digita (como o texto de uma busca).</li>
-  <li><strong>Relatórios de erro</strong> (Firebase Crashlytics, se a opção estiver ligada): quando o app fecha com
+  <li><strong>Relatórios de erro</strong> (se a opção estiver ligada): quando o app fecha com
     erro ou algo falha, o registro técnico do erro, o modelo e o estado do aparelho (memória, espaço livre,
     orientação), a versão do app, a tela e o treino que estavam abertos e os últimos passos no app.</li>
   <li><strong>Resumo da conta</strong> (só com conta): junto do progresso, guardamos um resumo para entender como o
@@ -85,7 +83,7 @@ ferramentas de análise.</p>
     quantos acertos numa música).</li>
   <li>A permissão de localização pedida no Android 11 e anteriores serve só para encontrar teclados Bluetooth (uma
     exigência do Android); o app não lê nem guarda sua localização.</li>
-  <li>Se o app fechar com erro, além do relatório do Crashlytics (se a opção estiver ligada), o texto completo do
+  <li>Se o app fechar com erro, além do relatório de erro (se a opção estiver ligada), o texto completo do
     erro fica guardado no aparelho e só é enviado se você escolher compartilhá-lo.</li>
 </ul>
 
@@ -103,14 +101,13 @@ foi enviado segue os prazos abaixo; para apagar antes, peça pelo e-mail acima.<
 
 <h2>Com quem compartilhamos</h2>
 <ul>
-  <li><strong>Google Firebase</strong> (Authentication e Cloud Firestore): guarda a conta, o progresso e o resumo
-    da conta. <a href="https://firebase.google.com/support/privacy">Privacidade do Firebase</a>.</li>
-  <li><strong>Google Analytics para Firebase</strong>: recebe os dados de uso.
-    <a href="https://firebase.google.com/support/privacy">Privacidade do Firebase</a> e
-    <a href="https://policies.google.com/technologies/partner-sites">como o Google usa os dados dos apps que usam
-    seus serviços</a>.</li>
-  <li><strong>Firebase Crashlytics</strong>: recebe os relatórios de erro.
-    <a href="https://firebase.google.com/support/privacy">Privacidade do Firebase</a>.</li>
+  <li><strong>Railway</strong>: hospeda o nosso servidor e o banco de dados, onde ficam a conta, o progresso, o resumo
+    da conta, os dados de uso e os relatórios de erro. Os dados podem ficar em servidores fora do Brasil.
+    <a href="https://railway.com/legal/privacy">Privacidade da Railway</a>.</li>
+  <li><strong>Google</strong> (só ao entrar com o Google): confirma a sua conta Google para o app.
+    <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</li>
+  <li><strong>Resend</strong>: envia os e-mails da conta (confirmar o e-mail, trocar a senha) e recebe o endereço de
+    e-mail para isso. <a href="https://resend.com/legal/privacy-policy">Privacidade da Resend</a>.</li>
   <li><strong>Google Play</strong>: compras, assinaturas e atualizações do app.
     <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</li>
   <li><strong>GitHub</strong>: o app baixa músicas, lições e as notas das versões novas do GitHub; como em qualquer
@@ -121,7 +118,7 @@ foi enviado segue os prazos abaixo; para apagar antes, peça pelo e-mail acima.<
 
 <h2>Segurança</h2>
 <p>Os dados vão criptografados (HTTPS) e, na nuvem, cada conta só lê e grava o próprio progresso. Os dados de uso
-e os relatórios de erro só podem ser vistos pelo desenvolvedor, no console do Firebase.</p>
+e os relatórios de erro só podem ser vistos pelo desenvolvedor, no painel de administração do app.</p>
 
 <h2>Por quanto tempo guardamos</h2>
 <ul>
@@ -161,7 +158,7 @@ peça a exclusão pelo e-mail acima.</p>
 
 <section id="en" lang="en">
 <h1>Pianzo Privacy Policy</h1>
-<p class="muted">Last updated: November 16, 2026</p>
+<p class="muted">Last updated: December 11, 2026</p>
 
 <p>This policy explains what data the <strong>Pianzo</strong> app (Android, package <code>com.pianzo.app</code>)
 collects, how it is used and shared, and how you can have it deleted. Contact:
@@ -171,30 +168,29 @@ collects, how it is used and shared, and how you can have it deleted. Contact:
 <ul>
   <li>The app works without an account: without signing in, your progress stays on your device.</li>
   <li>With an account, we store your progress in the cloud so you don't lose it and can use it on other devices.</li>
-  <li>No ads, and we don't sell data. To improve the app we use Google Analytics for Firebase (how the app is used)
-    and Firebase Crashlytics (error reports), without the advertising ID. You can turn both off in ⚙ Settings →
-    Privacy.</li>
+  <li>No ads, and we don't sell data. To improve the app, it sends our server how it is used and the errors that
+    happen, without the advertising ID. You can turn both off in ⚙ Settings → Privacy.</li>
 </ul>
 
 <h2>Data we collect</h2>
 <ul>
   <li><strong>Account</strong> (only if you create one): email and, when signing in with Google, profile name and
-    photo, plus an account identifier. With email and password, the password is handled by Firebase Authentication
-    and is never visible to us.</li>
+    photo, plus an account identifier. With email and password, we only store a scrambled version of the password
+    (hash), which can't be turned back into the password.</li>
   <li><strong>Progress</strong> (only with an account): practice history (lessons, songs played, accuracy, timing
     and per-note statistics), levels, achievements, coins, unlocked songs, some app preferences and the model of the
     device that synced last.</li>
   <li><strong>Subscription</strong>: purchases are made through Google Play. We receive confirmation that a
     subscription is active, the chosen plan, whether auto-renew is on and the purchase identifier; we have no access
     to your payment details.</li>
-  <li><strong>Usage data</strong> (Google Analytics for Firebase, if the option is on): what you do in the app
+  <li><strong>Usage data</strong> (if the option is on): what you do in the app
     (screens opened; lessons, drills and songs started and finished, with accuracy, times and levels; settings;
     whether you play on a USB, Bluetooth or on-screen keyboard, and the keyboard's name; use of coins and of the
-    subscription screen), plus device and app information (model, Android version, language, app version) and an
-    identifier of the installed app (Firebase app instance ID). Google derives an approximate region (country,
-    city) from the IP address, which is not stored. We don't collect the advertising ID. With an account, this data
+    subscription screen), plus device and app information (model, Android version, language, app version) and a
+    random code created when the app is installed. The country comes from the SIM card or the device language. We
+    don't collect the advertising ID. With an account, this data
     is linked to the account identifier. We never send what you type (such as a search query).</li>
-  <li><strong>Error reports</strong> (Firebase Crashlytics, if the option is on): when the app crashes or something
+  <li><strong>Error reports</strong> (if the option is on): when the app crashes or something
     fails, the technical error record, the device model and state (memory, free space, orientation), the app
     version, the screen and drill that were open and the last steps taken in the app.</li>
   <li><strong>Account summary</strong> (only with an account): next to your progress we store a summary to
@@ -217,7 +213,7 @@ collects, how it is used and shared, and how you can have it deleted. Contact:
     many were right in a song).</li>
   <li>The location permission requested on Android 11 and earlier is only used to find Bluetooth keyboards (an
     Android requirement); the app never reads or stores your location.</li>
-  <li>If the app crashes, besides the Crashlytics report (if the option is on), the full error text is kept on the
+  <li>If the app crashes, besides the error report (if the option is on), the full error text is kept on the
     device and only sent if you choose to share it.</li>
 </ul>
 
@@ -234,14 +230,13 @@ follows the retention periods below; to delete it sooner, ask us by email.</p>
 
 <h2>Who we share data with</h2>
 <ul>
-  <li><strong>Google Firebase</strong> (Authentication and Cloud Firestore): stores your account, progress and
-    account summary. <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</li>
-  <li><strong>Google Analytics for Firebase</strong>: receives usage data.
-    <a href="https://firebase.google.com/support/privacy">Firebase privacy</a> and
-    <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its
-    services</a>.</li>
-  <li><strong>Firebase Crashlytics</strong>: receives error reports.
-    <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</li>
+  <li><strong>Railway</strong>: hosts our server and database, which store your account, progress, account summary,
+    usage data and error reports. Data may be stored on servers outside Brazil.
+    <a href="https://railway.com/legal/privacy">Railway privacy</a>.</li>
+  <li><strong>Google</strong> (only when signing in with Google): confirms your Google account to the app.
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+  <li><strong>Resend</strong>: sends account e-mails (confirm your email, reset your password) and receives the email
+    address for that. <a href="https://resend.com/legal/privacy-policy">Resend privacy</a>.</li>
   <li><strong>Google Play</strong>: purchases, subscriptions and app updates.
     <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
   <li><strong>GitHub</strong>: the app downloads songs, lessons and release notes from GitHub; as with any website
@@ -252,7 +247,7 @@ follows the retention periods below; to delete it sooner, ask us by email.</p>
 
 <h2>Security</h2>
 <p>Data is encrypted in transit (HTTPS) and, in the cloud, each account can only read and write its own progress.
-Usage data and error reports can only be seen by the developer, in the Firebase console.</p>
+Usage data and error reports can only be seen by the developer, in the app's admin panel.</p>
 
 <h2>Retention</h2>
 <ul>
